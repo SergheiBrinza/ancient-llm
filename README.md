@@ -14,6 +14,8 @@ The catalogue holds 153,022 works in 46 language codes from 69 sources. Every wo
 
 <p align="center"><img src="figures/catalogue_languages.png" width="62%" alt="The catalogue by language"></p>
 
+*Source code is kept private and is available on request.*
+
 ## Why
 
 A model trained only on pre-1540 text can show what reasoning looked like before modern science. That needs a corpus where every text is dated, attributed and free of later knowledge, and that is what this project builds.
@@ -37,7 +39,7 @@ Sources include Perseus and First1KGreek, Kanripo and CBETA, OpenITI, Ganjoor, t
 
 1. Originals in `1-raw/` are never edited.
 2. Raw data is organised by source, not by century: one source, one folder, one licence.
-3. A source without a licence is not accepted.
+3. Every source carries its licence; for 51 of 71 raw source folders the licence file is still being added.
 4. Every work is one row in `catalog.csv`.
 5. The 1540 cut-off and contamination are flagged in metadata, not deleted; filtering happens when a training set is generated.
 6. Synthetic material stays in a quarantine layer and never enters training data.
